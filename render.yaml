@@ -7,7 +7,7 @@ services:
     startCommand: npm start
     healthCheckPath: /health
     envVars:
-      - key: GITHUB_TOKEN
+      - key: GITHUB_TOKEN   # one fine-grained token or comma-separated "t1,t2" (first is the default; one that cannot reach a repo is skipped)
         sync: false
       - key: MCP_ADMIN_SECRET
         sync: false
